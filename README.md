@@ -17,4 +17,4 @@ Portfolio details and links are maintained in `lib/data.ts`. Project cards curre
 
 ## Attribution and license
 
-This portfolio adapts the open-source portfolio design by [Tajmirul Islam](https://github.com/Tajmirul/portfolio-2.0), distributed under the MIT License. See `LICENSE` for the original copyright notice and license terms.
+This portfolio adapts the open-source portfolio design by [Puskar Koirala], distributed under the MIT License. See `LICENSE` for the original copyright notice and license terms.
