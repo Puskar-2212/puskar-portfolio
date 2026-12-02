@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" fill="none">
+  <rect width="1200" height="800" fill="#17191D"/>
+  <circle cx="1000" cy="170" r="240" fill="#243C43"/>
+  <circle cx="1000" cy="170" r="160" stroke="#38D6A3" stroke-width="3" opacity=".55"/>
+  <path d="M800 270 900 190l90 40 110-130" stroke="#38D6A3" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="800" cy="270" r="12" fill="#38D6A3"/><circle cx="900" cy="190" r="12" fill="#38D6A3"/><circle cx="990" cy="230" r="12" fill="#38D6A3"/><circle cx="1100" cy="100" r="12" fill="#38D6A3"/>
+  <text x="82" y="350" fill="#F5F5F5" font-family="Arial,sans-serif" font-size="72" font-weight="700">WAYFAIR</text>
+  <text x="86" y="425" fill="#38D6A3" font-family="Arial,sans-serif" font-size="30" letter-spacing="8">CUSTOMER SEGMENTATION</text>
+  <text x="86" y="500" fill="#A5ADB4" font-family="Arial,sans-serif" font-size="24">RFM ANALYSIS · CUSTOMER INSIGHTS</text>
+  <rect x="85" y="585" width="14" height="95" rx="7" fill="#38D6A3"/><rect x="116" y="550" width="14" height="130" rx="7" fill="#4AB9C8"/><rect x="147" y="520" width="14" height="160" rx="7" fill="#7982F5"/>
+</svg>

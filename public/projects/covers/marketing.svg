@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" fill="none">
+  <rect width="1200" height="800" fill="#191823"/>
+  <circle cx="1000" cy="180" r="240" fill="#292640"/>
+  <rect x="790" y="350" width="66" height="230" rx="12" fill="#8F83FF"/><rect x="882" y="270" width="66" height="310" rx="12" fill="#5AC8C1"/><rect x="974" y="210" width="66" height="370" rx="12" fill="#F3B65B"/><rect x="1066" y="145" width="66" height="435" rx="12" fill="#EA76A6"/>
+  <path d="M780 620h380" stroke="#6E6B82" stroke-width="4"/>
+  <text x="82" y="315" fill="#F5F5F5" font-family="Arial,sans-serif" font-size="66" font-weight="700">MARKETING</text>
+  <text x="86" y="390" fill="#F5F5F5" font-family="Arial,sans-serif" font-size="58" font-weight="700">CHANNEL ANALYSIS</text>
+  <text x="86" y="470" fill="#AFAACB" font-family="Arial,sans-serif" font-size="26" letter-spacing="6">PERFORMANCE · CAMPAIGNS · INSIGHTS</text>
+  <path d="M90 580h470" stroke="#8F83FF" stroke-width="4" opacity=".7"/>
+</svg>

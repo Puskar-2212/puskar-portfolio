@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" fill="none">
+  <rect width="1200" height="800" fill="#171D25"/>
+  <circle cx="1000" cy="400" r="275" fill="#202E3D"/>
+  <rect x="850" y="130" width="250" height="420" rx="18" fill="#F2F4F7"/>
+  <circle cx="920" cy="215" r="32" fill="#72B7D6"/>
+  <rect x="975" y="195" width="83" height="11" rx="5" fill="#263648"/><rect x="975" y="217" width="65" height="8" rx="4" fill="#97A6B5"/>
+  <rect x="885" y="280" width="175" height="10" rx="5" fill="#4B91B1"/><rect x="885" y="305" width="175" height="7" rx="3" fill="#CBD1D8"/><rect x="885" y="322" width="145" height="7" rx="3" fill="#CBD1D8"/>
+  <rect x="885" y="368" width="155" height="10" rx="5" fill="#4B91B1"/><rect x="885" y="393" width="175" height="7" rx="3" fill="#CBD1D8"/><rect x="885" y="410" width="165" height="7" rx="3" fill="#CBD1D8"/>
+  <rect x="885" y="456" width="125" height="10" rx="5" fill="#4B91B1"/><rect x="885" y="481" width="175" height="7" rx="3" fill="#CBD1D8"/>
+  <text x="82" y="350" fill="#F5F5F5" font-family="Arial,sans-serif" font-size="72" font-weight="700">RESUME BUILDER</text>
+  <text x="86" y="425" fill="#72B7D6" font-family="Arial,sans-serif" font-size="30" letter-spacing="7">BUILD YOUR NEXT CHAPTER</text>
+  <text x="86" y="500" fill="#A8B2BD" font-family="Arial,sans-serif" font-size="24">CAREER DETAILS · CLEAR PRESENTATION</text>
+</svg>

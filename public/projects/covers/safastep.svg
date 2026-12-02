@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" fill="none">
+  <rect width="1200" height="800" fill="#14201B"/>
+  <circle cx="910" cy="400" r="260" fill="#1F382A"/>
+  <circle cx="910" cy="400" r="190" stroke="#8CDB80" stroke-width="3" opacity=".45"/>
+  <path d="M925 500c-115-20-170-105-130-220 95 4 164 65 160 150-20-62-70-105-140-125 70 52 105 115 110 195Z" fill="#8CDB80"/>
+  <path d="M886 469c18-77 59-132 119-174" stroke="#193A28" stroke-width="10" stroke-linecap="round"/>
+  <text x="82" y="350" fill="#F5F5F5" font-family="Arial,sans-serif" font-size="82" font-weight="700">SAFASTEP</text>
+  <text x="86" y="425" fill="#8CDB80" font-family="Arial,sans-serif" font-size="30" letter-spacing="8">MOVE FOR A GREENER WORLD</text>
+  <text x="86" y="500" fill="#B7C2BB" font-family="Arial,sans-serif" font-size="24">COMMUNITY · ACTIVITY · ECO POINTS</text>
+  <circle cx="99" cy="625" r="13" fill="#8CDB80"/><circle cx="145" cy="625" r="13" fill="#B9E69D"/><circle cx="191" cy="625" r="13" fill="#D4F0B7"/>
+</svg>
